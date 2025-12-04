@@ -1,10 +1,10 @@
 {
-  "name": "@cloudwerxlab/gpt-image-1-mcp",
+  "name": "@iflow-mcp/gpt-image-1-mcp",
   "version": "1.1.7",
   "description": "A Model Context Protocol server for OpenAI's gpt-image-1 model",
   "type": "module",
   "bin": {
-    "@cloudwerxlab/gpt-image-1-mcp": "build/index.js"
+    "@iflow-mcp/gpt-image-1-mcp": "build/index.js"
   },
   "files": [
     "build",
